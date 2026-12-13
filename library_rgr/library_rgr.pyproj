@@ -26,6 +26,8 @@
     <Compile Include="controllers\__init__.py" />
     <Compile Include="library_rgr.py" />
     <Compile Include="models\database_model.py" />
+    <Compile Include="models\orm_entities.py" />
+    <Compile Include="models\orm_model.py" />
     <Compile Include="models\__init__.py" />
     <Compile Include="views\console_view.py" />
     <Compile Include="views\__init__.py" />
@@ -35,10 +37,12 @@
     <Content Include=".env.example" />
     <Content Include=".gitignore" />
     <Content Include="requirements.txt" />
+    <Content Include="sql\lab2_indexes_and_trigger.sql" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="models\" />
     <Folder Include="controllers\" />
+    <Folder Include="sql\" />
     <Folder Include="views\" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
